@@ -1,5 +1,4 @@
 Welcome to the WiSOL Github page made by GREATECH GmbH to support the WSSFM10 Sigfox Modules by WiSOL.<br>
-A WIKI about the WSSFM10 module and other Sensoco products is here: http://sensoco.wikidot.com/start <br>
 We like to add here (Eagle) CAD library, schematics (eg. BoB Module) and demo projects for different MCUs using the Sigfox modules.
 For purchase you can request price at http://www.greatech.de or order by web shop (soon) http://syncronice.me/products/<br>
 A more detailed Wiki we try to build here: http://sensoco.wikidot.com/start
