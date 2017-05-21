@@ -3,7 +3,7 @@ We like to add here (Eagle) CAD library, schematics (eg. BoB Module) and demo pr
 For purchase you can request price at http://www.greatech.de or order by web shop (soon) http://syncronice.me/products/<br>
 A more detailed Wiki we try to build here: http://sensoco.wikidot.com/start
 
-WiSOL is a trademark by WiSOL South Korea
+WiSOL is a trademark by WiSOL South Korea<br>
 GREATECH, Syncronice and Sensoco are trademark by GREATECH GmbH Germany
 
 GREATECH GmbH<br>
