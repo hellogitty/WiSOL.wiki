@@ -1,4 +1,5 @@
-Welcome to the WiSOL wiki made by GREATECH GmbH to support the Sigfox Modules by WiSOL.<br>
+Welcome to the WiSOL Github page made by GREATECH GmbH to support the WSSFM10 Sigfox Modules by WiSOL.<br>
+A WIKI about the WSSFM10 module and other Sensoco products is here: http://sensoco.wikidot.com/start <br>
 We like to add here (Eagle) CAD library, schematics (eg. BoB Module) and demo projects for different MCUs using the Sigfox modules.
 For purchase you can request price at http://www.greatech.de or order by web shop (soon) http://syncronice.me/products/<br>
 A more detailed Wiki we try to build here: http://sensoco.wikidot.com/start
@@ -6,7 +7,7 @@ A more detailed Wiki we try to build here: http://sensoco.wikidot.com/start
 WiSOL is a trademark by WiSOL South Korea<br>
 GREATECH, Syncronice and Sensoco are trademark by GREATECH GmbH Germany
 
-GREATECH GmbH<br>
+**GREATECH GmbH**<br>
 Lindenstr. 66A<br>
 45478 Mülheim an der Ruhr, Germany<br>
 USt-ID-Nr.: 	DE230390597<br>
@@ -14,10 +15,12 @@ WEEE-Reg.-Nr.: 	DE 39441116<br>
 E-Mail: 	info@greatech.de<br>
 Telephone: 	+49 (0) 208 - 740 49 27 0<br>
 Fax no.: 	+49 (0) 208 - 740 49 27 19<br>
+http://www.greatech.de
 
-WiSOL<br>
+**WiSOL**<br>
 Company 	WISOL Corp<br>
 Address 	531-7 Gijang-ro Osan-si Gyeonggi-do<br>
 CEO 	 	Kim Ji Ho<br>
 TEL 	 	070-7837-2730<br>
 FAX 	 	031-378-6340<br>
+http://www.wisol.co.kr/2016_company_eng/?ckattempt=1
