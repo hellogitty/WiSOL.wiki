@@ -1,5 +1,5 @@
 Welcome to the WiSOL wiki made by GREATECH GmbH to support the Sigfox Modules by WiSOL.<br>
-We like to add here (Eagle) CAD library and demo projects for different MCUs using the Sigfox modules.
+We like to add here (Eagle) CAD library, schematics (eg. BoB Module) and demo projects for different MCUs using the Sigfox modules.
 For purchase you can request price at http://www.greatech.de or order by web shop (soon) http://syncronice.me/products/<br>
 A more detailed Wiki we try to build here: http://sensoco.wikidot.com/start
 
